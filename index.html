@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN" data-language="zh-CN" data-language-root>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f2eb">
+    <meta name="description" content="一家人的日常吃饭助手">
+    <title>灶边 · 家庭烹饪助手</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-cn="跳到主要内容" data-en="Skip to main content">跳到主要内容</a>
+
+    <div class="app-frame" data-app="cookbook" data-language="zh-CN" data-language-root>
+      <aside class="sidebar" id="primary-sidebar" aria-label="主导航" data-aria-label-cn="主导航" data-aria-label-en="Primary navigation" data-region="navigation">
+        <div class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">灶</span>
+          <div>
+            <p class="brand-name">灶边</p>
+            <p class="brand-subtitle" data-cn="一家人的吃饭助手" data-en="A better family table">一家人的吃饭助手</p>
+          </div>
+        </div>
+
+        <button class="household-switcher" type="button" data-action="open-household-switcher" aria-label="切换家庭" data-aria-label-cn="切换家庭" data-aria-label-en="Switch household">
+          <span class="household-avatar" aria-hidden="true">林</span>
+          <span class="household-copy">
+            <strong data-cn="林家的厨房" data-en="Lin family kitchen">林家的厨房</strong>
+            <small data-cn="3 位成员" data-en="3 members">3 位成员</small>
+          </span>
+          <span class="chevron" aria-hidden="true">⌄</span>
+        </button>
+
+        <nav class="primary-nav" aria-label="产品导航" data-aria-label-cn="产品导航" data-aria-label-en="Product navigation">
+          <p class="nav-label" data-cn="我的厨房" data-en="My kitchen">我的厨房</p>
+          <a class="nav-item is-active" href="#today" data-view="today" aria-current="page"><span class="nav-icon" aria-hidden="true">◷</span><span data-cn="今天" data-en="Today">今天</span><span class="nav-count">3</span></a>
+          <a class="nav-item" href="#week-plan" data-view="week"><span class="nav-icon" aria-hidden="true">▦</span><span data-cn="一周计划" data-en="Week plan">一周计划</span></a>
+          <a class="nav-item" href="#shopping" data-view="shopping"><span class="nav-icon" aria-hidden="true">□</span><span data-cn="采购清单" data-en="Shopping list">采购清单</span><span class="nav-count nav-count-warm">8</span></a>
+          <a class="nav-item" href="#records" data-view="records"><span class="nav-icon" aria-hidden="true">↗</span><span data-cn="做饭记录" data-en="Cooking log">做饭记录</span></a>
+
+          <p class="nav-label nav-label-spaced" data-cn="家庭" data-en="Household">家庭</p>
+          <a class="nav-item" href="#family" data-view="family"><span class="nav-icon" aria-hidden="true">◎</span><span data-cn="成员与设置" data-en="Family & settings">成员与设置</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="assistant-entry" type="button" data-action="open-assistant" aria-controls="assistant-panel">
+            <span class="assistant-spark" aria-hidden="true">✦</span>
+            <span><strong data-cn="问问灶边" data-en="Ask Zaobian">问问灶边</strong><small data-cn="帮你处理今晚这一餐" data-en="Help with dinner">帮你处理今晚这一餐</small></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </button>
+          <p class="sync-note"><span class="sync-dot" aria-hidden="true"></span><span data-cn="已保存 · 刚刚" data-en="Saved · just now">已保存 · 刚刚</span></p>
+        </div>
+      </aside>
+
+      <main id="main-content" class="main-content">
+        <header class="topbar" data-region="topbar">
+          <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">灶</span><span>灶边</span></div>
+          <div class="breadcrumb"><span data-cn="林家的厨房" data-en="Lin family kitchen">林家的厨房</span><span aria-hidden="true">/</span><strong data-cn="今天" data-en="Today">今天</strong></div>
+          <div class="topbar-actions">
+            <button class="language-toggle" type="button" data-action="toggle-language" data-language-toggle aria-label="切换中英文" data-aria-label-cn="切换中英文" data-aria-label-en="Switch language">
+              <span class="language-active" data-language-option="zh">中</span><span aria-hidden="true">/</span><span data-language-option="en">EN</span>
+            </button>
+            <button class="icon-button" type="button" data-action="open-notifications" aria-label="查看通知" data-aria-label-cn="查看通知" data-aria-label-en="View notifications"><span aria-hidden="true">♧</span><i class="notification-dot"></i></button>
+            <button class="profile-button" type="button" data-action="open-profile" aria-label="打开个人资料" data-aria-label-cn="打开个人资料" data-aria-label-en="Open profile"><span aria-hidden="true">林</span></button>
+          </div>
+        </header>
+
+        <div class="content-wrap">
+          <section class="page-intro" aria-labelledby="page-title" data-section="today-intro">
+            <div>
+              <p class="eyebrow" data-cn="周四 · 8月20日" data-en="THU · AUG 20">周四 · 8月20日</p>
+              <h1 id="page-title" data-cn="今晚，吃得刚刚好。" data-en="A good dinner, made easy.">今晚，吃得刚刚好。</h1>
+              <p class="intro-copy" data-cn="根据家人的口味、忌口和今天的节奏，给你一份能真正做出来的安排。" data-en="A doable plan shaped around your family's tastes, allergies, and tonight's pace.">根据家人的口味、忌口和今天的节奏，给你一份能真正做出来的安排。</p>
+            </div>
+            <div class="intro-actions">
+              <button class="button button-primary" type="button" data-action="regenerate-plan"><span aria-hidden="true">↻</span><span data-cn="换一份今天" data-en="Refresh today">换一份今天</span></button>
+              <button class="button button-quiet" type="button" data-action="open-settings"><span aria-hidden="true">⚙</span><span data-cn="偏好设置" data-en="Preferences">偏好设置</span></button>
+            </div>
+          </section>
+
+          <section class="alert-banner alert-allergy" id="allergy-warning" data-state="blocked-allergy" data-section="allergy-warning" aria-labelledby="allergy-title">
+            <span class="alert-icon" aria-hidden="true">!</span>
+            <div class="alert-copy">
+              <strong id="allergy-title" data-cn="已替全家避开 2 道含鸡蛋的菜" data-en="2 egg-containing recipes are blocked for your family">已替全家避开 2 道含鸡蛋的菜</strong>
+              <span data-cn="今天的菜单没有触发已记录的过敏原。替换菜谱时也会继续检查。" data-en="Today's plan is clear of recorded allergens. Replacements will be checked too.">今天的菜单没有触发已记录的过敏原。替换菜谱时也会继续检查。</span>
+            </div>
+            <button class="text-button" type="button" data-action="view-allergy-settings"><span data-cn="查看忌口" data-en="Review allergies">查看忌口</span> <span aria-hidden="true">→</span></button>
+          </section>
+
+          <section class="today-grid" id="today" data-view-panel="today" data-section="today" aria-labelledby="today-heading">
+            <div class="section-heading">
+              <div><p class="section-kicker" data-cn="今天的安排" data-en="TODAY'S PLAN">今天的安排</p><h2 id="today-heading" data-cn="三餐，按你的节奏来。" data-en="Three meals, at your pace.">三餐，按你的节奏来。</h2></div>
+              <a class="inline-link" href="#week-plan"><span data-cn="查看一周计划" data-en="View week plan">查看一周计划</span> <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <div class="meal-list" data-component="daily-meals">
+              <article class="meal-card meal-card-featured" data-meal-id="today-lunch" data-recipe-id="potato-chicken-stew" data-meal-state="planned" data-bind-status="planned">
+                <div class="meal-time"><span class="meal-marker marker-lunch" aria-hidden="true"></span><span data-cn="午餐" data-en="Lunch">午餐</span><time datetime="12:10">12:10</time></div>
+                <div class="meal-main">
+                  <div class="meal-visual visual-stew" aria-hidden="true"><span>锅</span></div>
+                  <div class="meal-info"><h3 data-cn="土豆炖鸡" data-en="Chicken & potato stew">土豆炖鸡</h3><p data-cn="一锅出 · 约 35 分钟 · 3 人份" data-en="One pot · 35 min · 3 servings">一锅出 · 约 35 分钟 · 3 人份</p><div class="tag-row"><span class="tag tag-green" data-cn="全家可吃" data-en="Family-safe">全家可吃</span><span class="tag" data-cn="蛋白质丰富" data-en="High protein">蛋白质丰富</span></div></div>
+                </div>
+                <div class="meal-side"><strong data-bind="meal.recipeNutrition.perServing.caloriesKcal" data-bind-value="346">346</strong><span data-cn="kcal / 人" data-en="kcal / person">kcal / 人</span><button class="round-arrow" type="button" data-action="open-recipe" data-recipe-id="potato-chicken-stew" aria-label="打开土豆炖鸡食谱" data-aria-label-cn="打开土豆炖鸡食谱" data-aria-label-en="Open chicken and potato stew recipe">↗</button></div>
+              </article>
+
+              <article class="meal-card" data-meal-id="today-dinner" data-recipe-id="tofu-cabbage-bowl" data-meal-state="planned" data-bind-status="planned">
+                <div class="meal-time"><span class="meal-marker marker-dinner" aria-hidden="true"></span><span data-cn="晚餐" data-en="Dinner">晚餐</span><time datetime="18:30">18:30</time></div>
+                <div class="meal-main"><div class="meal-visual visual-tofu" aria-hidden="true"><span>豆</span></div><div class="meal-info"><h3 data-cn="白菜烧豆腐" data-en="Braised tofu & cabbage">白菜烧豆腐</h3><p data-cn="家常炖菜 · 约 25 分钟 · 3 人份" data-en="Homestyle braise · 25 min · 3 servings">家常炖菜 · 约 25 分钟 · 3 人份</p><div class="tag-row"><span class="tag tag-green" data-cn="素食" data-en="Vegetarian">素食</span><span class="tag" data-cn="低钠提醒" data-en="Lower sodium">低钠提醒</span></div></div></div>
+                <div class="meal-side"><strong data-bind="meal.recipeNutrition.perServing.caloriesKcal" data-bind-value="128.36">128.36</strong><span data-cn="kcal / 人" data-en="kcal / person">kcal / 人</span><button class="round-arrow" type="button" data-action="open-recipe" data-recipe-id="tofu-cabbage-bowl" aria-label="打开白菜烧豆腐食谱" data-aria-label-cn="打开白菜烧豆腐食谱" data-aria-label-en="Open braised tofu and cabbage recipe">↗</button></div>
+              </article>
+
+              <article class="meal-card meal-card-muted" data-meal-id="today-breakfast" data-recipe-id="biangbiang-vegetable-noodles" data-meal-state="logged" data-bind-status="logged">
+                <div class="meal-time"><span class="meal-marker marker-breakfast" aria-hidden="true"></span><span data-cn="早餐" data-en="Breakfast">早餐</span><time datetime="07:40" data-cn="已记录" data-en="Logged">已记录</time></div>
+                <div class="meal-main"><div class="meal-visual visual-noodles" aria-hidden="true"><span>面</span></div><div class="meal-info"><h3 data-cn="油泼面配青菜" data-en="Biangbiang noodles & greens">油泼面配青菜</h3><p data-cn="已记录 · 实际份量 210 g" data-en="Logged · actual portion 210 g">已记录 · 实际份量 210 g</p></div></div>
+                <div class="meal-side"><strong data-bind="loggedNutrition.caloriesKcal" data-bind-value="453.94">453.94</strong><span data-cn="kcal / 人" data-en="kcal / person">kcal / 人</span><button class="round-arrow" type="button" data-action="open-record" data-record-id="record-breakfast" aria-label="打开早餐记录" data-aria-label-cn="打开早餐记录" data-aria-label-en="Open breakfast record">✓</button></div>
+              </article>
+            </div>
+
+            <aside class="nutrition-card" id="nutrition-summary" data-component="nutrition-summary" aria-labelledby="nutrition-heading">
+              <div class="card-topline"><span class="card-label" data-cn="营养目标" data-en="NUTRITION GOAL">营养目标</span><button class="more-button" type="button" data-action="edit-nutrition-goal" aria-label="编辑营养目标" data-aria-label-cn="编辑营养目标" data-aria-label-en="Edit nutrition goal">···</button></div>
+              <h3 id="nutrition-heading" data-cn="今天已记录成人目标的 25% · 已记录 1 餐" data-en="25% of adult household target logged · 1 meal logged">已记录早餐的 25% 目标</h3>
+              <div class="goal-ring" aria-label="已完成 25% 的成人全家每日热量目标（2位成人，不含儿童）" data-aria-label-cn="已完成 25% 的成人全家每日热量目标（2位成人，不含儿童）" data-aria-label-en="25% of the adult household calorie target logged (2 adults, child excluded)"><span><strong data-bind="loggedNutrition.caloriesKcal" data-bind-value="453.94">453.94</strong><small data-cn="/ 1,800 kcal · 成人目标 2人" data-en="/ 1,800 kcal · Adults (2) target">/ 1,800 kcal</small></span></div>
+              <div class="metric-list">
+                <div class="metric-row" data-metric="protein"><span><span data-cn="蛋白质" data-en="Protein">蛋白质</span> <small>Protein</small></span><strong><span data-bind="loggedNutrition.proteinG" data-bind-value="13.27">13.27</span> <em data-cn="/ 90g" data-en="/ 90g">/ 90g</em></strong><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="15" data-aria-label-cn="蛋白质 15%" data-aria-label-en="Protein 15%" aria-label="蛋白质 15%"><i data-progress="15" style="--progress:15%"></i></div></div>
+                <div class="metric-row" data-metric="vegetables"><span><span data-cn="蔬菜" data-en="Vegetables">蔬菜</span> <small>Vegetables</small></span><strong><span data-bind="nutrition.vegetables" data-bind-value="2">2</span> <em data-cn="/ 3 份" data-en="/ 3 servings">/ 3 份</em></strong><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="67" data-aria-label-cn="蔬菜 2 / 3 份" data-aria-label-en="Vegetables 2 of 3 servings" aria-label="蔬菜 2 / 3 份"><i data-progress="67" style="--progress:67%"></i></div></div>
+                <div class="metric-row" data-metric="water"><span><span data-cn="饮水" data-en="Water">饮水</span> <small>Water</small></span><strong><span data-bind="nutrition.water" data-bind-value="4">4</span> <em data-cn="/ 6 杯" data-en="/ 6 cups">/ 6 杯</em></strong><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="67" data-aria-label-cn="饮水 4 / 6 杯" data-aria-label-en="Water 4 of 6 cups" aria-label="饮水 4 / 6 杯"><i data-progress="67" style="--progress:67%"></i></div></div>
+              </div>
+              <p class="card-footnote" data-cn="只统计今天当前计划中已记录的全家摄入（1 餐）· 成人目标 1,800 kcal（2人，不含儿童）" data-en="Only current-day logged household intake counts (1 meal) · Adult target 1,800 kcal (2 adults, child excluded)">只统计已记录的早餐 · 计划中的午餐和晚餐尚未计入</p>
+            </aside>
+
+            <article class="next-action" id="next-action" data-component="next-action">
+              <div class="next-action-index">01</div><div><p class="section-kicker" data-cn="下一步" data-en="NEXT UP">下一步</p><h3 data-cn="把鸡肉提前腌上，晚餐会轻松很多。" data-en="Marinate the chicken now; dinner will be easier later.">把鸡肉提前腌上，晚餐会轻松很多。</h3><p data-cn="土豆炖鸡 · 需要 5 分钟准备" data-en="Chicken & potato stew · 5 min prep">土豆炖鸡 · 需要 5 分钟准备</p></div><button class="button button-dark" type="button" data-action="open-recipe" data-recipe-id="potato-chicken-stew"><span data-cn="开始准备" data-en="Start prep">开始准备</span> <span aria-hidden="true">→</span></button>
+            </article>
+          </section>
+
+          <section class="section-block" id="week-plan" data-view-panel="week" data-section="week-plan" aria-labelledby="week-heading">
+            <div class="section-heading"><div><p class="section-kicker" data-cn="接下来 7 天" data-en="NEXT 7 DAYS">接下来 7 天</p><h2 id="week-heading" data-cn="一周计划，留一点余地。" data-en="A week with room to breathe.">一周计划，留一点余地。</h2></div><div class="section-actions"><button class="button button-quiet" type="button" data-action="open-plan-settings"><span data-cn="调整规则" data-en="Adjust rules">调整规则</span></button><button class="button button-primary" type="button" data-action="generate-week"><span data-cn="生成计划" data-en="Generate plan">生成计划</span></button></div></div>
+            <div class="week-strip" role="group" aria-label="一周日期" data-aria-label-cn="一周日期" data-aria-label-en="Week dates" data-component="week-tabs">
+              <button class="day-tab is-today" type="button" aria-pressed="true" data-day="2026-08-20"><small data-cn="周四" data-en="Thu">周四</small><strong>20</strong><span data-cn="今天" data-en="Today">今天</span></button>
+              <button class="day-tab" type="button" aria-pressed="false" data-day="2026-08-21"><small data-cn="周五" data-en="Fri">周五</small><strong>21</strong><span data-cn="3 餐" data-en="3 meals">3 餐</span></button>
+              <button class="day-tab" type="button" aria-pressed="false" data-day="2026-08-22"><small data-cn="周六" data-en="Sat">周六</small><strong>22</strong><span data-cn="3 餐" data-en="3 meals">3 餐</span></button>
+              <button class="day-tab" type="button" aria-pressed="false" data-day="2026-08-23"><small data-cn="周日" data-en="Sun">周日</small><strong>23</strong><span data-cn="2 餐" data-en="2 meals">2 餐</span></button>
+              <button class="day-tab" type="button" aria-pressed="false" data-day="2026-08-24"><small data-cn="周一" data-en="Mon">周一</small><strong>24</strong><span data-cn="3 餐" data-en="3 meals">3 餐</span></button>
+              <button class="day-tab" type="button" aria-pressed="false" data-day="2026-08-25"><small data-cn="周二" data-en="Tue">周二</small><strong>25</strong><span data-cn="3 餐" data-en="3 meals">3 餐</span></button>
+              <button class="day-tab" type="button" aria-pressed="false" data-day="2026-08-26"><small data-cn="周三" data-en="Wed">周三</small><strong>26</strong><span data-cn="3 餐" data-en="3 meals">3 餐</span></button>
+            </div>
+            <div class="plan-board" id="week-plan-board" data-component="week-plan-board" role="region" aria-label="今天的三餐计划" data-aria-label-cn="今天的三餐计划" data-aria-label-en="Today's meal plan" tabindex="0" data-scroll-region>
+              <div class="plan-row plan-row-head"><span data-cn="时间" data-en="MEAL">时间</span><span data-cn="菜谱" data-en="RECIPE">菜谱</span><span data-cn="状态" data-en="STATUS">状态</span><span data-cn="热量 / 人" data-en="KCAL / PERSON">热量 / 人</span></div>
+              <div class="plan-row" data-meal-state="logged"><span class="slot-name"><span data-cn="早餐" data-en="Breakfast">早餐</span><small>07:40</small></span><span><strong data-cn="油泼面配青菜" data-en="Biangbiang noodles & greens">油泼面配青菜</strong><small data-cn="主食 · 实际 210 g" data-en="Staple · actual 210 g">主食 · 实际 210 g</small></span><span><span class="status status-done" data-cn="已记录" data-en="Logged">已记录</span></span><span data-bind="loggedNutrition.caloriesKcal" data-bind-value="453.94">453.94 <span data-cn="kcal / 人" data-en="kcal / person">kcal / 人</span></span></div>
+              <div class="plan-row" data-meal-state="planned"><span class="slot-name"><span data-cn="午餐" data-en="Lunch">午餐</span><small>12:10</small></span><span><strong data-cn="土豆炖鸡" data-en="Chicken & potato stew">土豆炖鸡</strong><small data-cn="一锅出 · 预计 35 分钟" data-en="One pot · 35 min planned">一锅出 · 预计 35 分钟</small></span><span><span class="status status-ready" data-cn="可开始" data-en="Ready">可开始</span></span><span data-bind="meal.recipeNutrition.perServing.caloriesKcal" data-bind-value="346">346 <span data-cn="kcal / 人" data-en="kcal / person">kcal / 人</span></span></div>
+              <div class="plan-row" data-meal-state="planned"><span class="slot-name"><span data-cn="晚餐" data-en="Dinner">晚餐</span><small>18:30</small></span><span><strong data-cn="白菜烧豆腐" data-en="Braised tofu & cabbage">白菜烧豆腐</strong><small data-cn="素食 · 预计 25 分钟" data-en="Vegetarian · 25 min planned">素食 · 预计 25 分钟</small></span><span><span class="status" data-cn="待准备" data-en="Planned">待准备</span></span><span data-bind="meal.recipeNutrition.perServing.caloriesKcal" data-bind-value="128.36">128.36 <span data-cn="kcal / 人" data-en="kcal / person">kcal / 人</span></span></div>
+            </div>
+            <p class="table-scroll-hint" id="week-plan-scroll-hint"><span aria-hidden="true">↔</span> <span data-cn="左右滑动查看更多计划" data-en="Swipe horizontally to see the full plan">左右滑动查看更多计划</span></p>
+            <div class="plan-note"><span class="note-mark" aria-hidden="true">i</span><span data-cn="周日留出一餐自由安排。计划会自动避开小满的鸡蛋过敏。" data-en="Sunday has one open meal. The plan always avoids Xiaoman's egg allergy.">周日留出一餐自由安排。计划会自动避开小满的鸡蛋过敏。</span><button class="text-button" type="button" data-action="open-allergy-details"><span data-cn="了解规则" data-en="Learn the rules">了解规则</span> <span aria-hidden="true">→</span></button></div>
+          </section>
+
+          <section class="section-block recipe-section" id="recipe-mode" data-view-panel="recipe" data-section="recipe-detail" aria-labelledby="recipe-heading">
+            <div class="recipe-hero">
+              <div class="recipe-photo visual-stew large-visual" role="img" aria-label="土豆炖鸡插画色块" data-aria-label-cn="土豆炖鸡插画色块" data-aria-label-en="Chicken and potato stew illustration"><span>土豆<br>炖鸡</span><i aria-hidden="true"></i></div>
+              <div class="recipe-copy"><p class="section-kicker" data-cn="菜谱详情 · 午餐" data-en="RECIPE DETAIL · LUNCH">菜谱详情 · 午餐</p><h2 id="recipe-heading" data-cn="土豆炖鸡" data-en="Chicken & potato stew">土豆炖鸡</h2><p data-cn="一锅炖出软糯土豆和入味鸡肉，适合全家一起吃。" data-en="Tender potatoes and savory chicken in one pot, made for the whole family.">一锅炖出软糯土豆和入味鸡肉，适合全家一起吃。</p><div class="recipe-facts"><span><strong>35</strong><span data-cn="分钟" data-en="min">分钟</span></span><span><strong>3</strong><span data-cn="人份" data-en="servings">人份</span></span><span><strong data-bind="meal.recipeNutrition.perServing.caloriesKcal" data-bind-value="346">346</strong><span data-cn="kcal / 人" data-en="kcal / person">kcal / 人</span></span></div><div class="tag-row"><span class="tag tag-green" data-cn="全家可吃" data-en="Family-safe">全家可吃</span><span class="tag" data-cn="一锅菜" data-en="One pot">一锅菜</span><span class="tag" data-cn="含大豆" data-en="Contains soy">含大豆</span></div><button class="button button-dark" type="button" data-action="start-cooking" data-recipe-id="potato-chicken-stew"><span data-cn="进入烹饪模式" data-en="Enter cooking mode">进入烹饪模式</span> <span aria-hidden="true">→</span></button></div>
+            </div>
+            <div class="cooking-mode" data-component="cooking-mode" data-state="ready">
+              <div class="cooking-mode-head"><div><p class="section-kicker" data-cn="烹饪模式预览" data-en="COOKING MODE PREVIEW">烹饪模式预览</p><h3 data-cn="跟着步骤走，不用来回翻菜谱。" data-en="Cook one clear step at a time.">跟着步骤走，不用来回翻菜谱。</h3></div><div class="timer" data-timer="00:35:00"><span class="timer-label" data-cn="计时器" data-en="Timer">计时器</span><strong>35:00</strong><button type="button" data-action="start-timer" aria-label="开始计时" data-aria-label-cn="开始计时" data-aria-label-en="Start timer">▶</button></div></div>
+              <ol class="step-list"><li class="step is-current"><span class="step-number">01</span><div><strong data-cn="鸡肉切块，加入少量酱油和姜片腌 5 分钟。" data-en="Cut the chicken and marinate with soy sauce for 5 minutes.">鸡肉切块，加入少量酱油和姜片腌 5 分钟。</strong><small data-cn="准备 · 5 分钟" data-en="Prep · 5 min">准备 · 5 分钟</small></div><button class="step-check" type="button" data-action="complete-step" aria-label="完成步骤一" data-aria-label-cn="完成步骤一" data-aria-label-en="Complete step one">○</button></li><li class="step"><span class="step-number">02</span><div><strong data-cn="土豆、胡萝卜切滚刀块，洋葱切丝。" data-en="Cut the potatoes and carrots; slice the onion.">土豆、胡萝卜切滚刀块，洋葱切丝。</strong><small data-cn="准备 · 5 分钟" data-en="Prep · 5 min">准备 · 5 分钟</small></div><button class="step-check" type="button" data-action="complete-step" aria-label="完成步骤二" data-aria-label-cn="完成步骤二" data-aria-label-en="Complete step two">○</button></li><li class="step"><span class="step-number">03</span><div><strong data-cn="热锅少油，把鸡肉煎至表面微黄。" data-en="Sear the chicken in a little oil until golden.">热锅少油，把鸡肉煎至表面微黄。</strong><small data-cn="烹饪 · 8 分钟" data-en="Cook · 8 min">烹饪 · 8 分钟</small></div><button class="step-check" type="button" data-action="complete-step" aria-label="完成步骤三" data-aria-label-cn="完成步骤三" data-aria-label-en="Complete step three">○</button></li></ol>
+            </div>
+          </section>
+
+          <section class="section-block shopping-section" id="shopping" data-view-panel="shopping" data-section="shopping-list" aria-labelledby="shopping-heading">
+            <div class="section-heading"><div><p class="section-kicker" data-cn="按计划汇总" data-en="FROM YOUR PLAN">按计划汇总</p><h2 id="shopping-heading" data-cn="采购清单，买刚好的量。" data-en="Shop for the right amount.">采购清单，买刚好的量。</h2><p class="section-subcopy" data-cn="消耗量来自菜谱计算，购买量按常见包装向上取整。" data-en="Consumption is recipe-derived; purchase amounts round up to common package sizes.">消耗量来自菜谱计算，购买量按常见包装向上取整。</p></div><button class="button button-quiet" type="button" data-action="share-shopping"><span data-cn="分享清单" data-en="Share list">分享清单</span> <span aria-hidden="true">↗</span></button></div>
+            <div class="shopping-summary"><div><strong>¥ 86</strong><span data-cn="预计本周采购" data-en="Estimated this week">预计本周采购</span></div><div><strong>8</strong><span data-cn="种食材" data-en="ingredients">种食材</span></div><div class="shopping-progress"><span data-cn="已买 2 / 8" data-en="2 / 8 bought">已买 2 / 8</span><div class="progress"><i data-progress="25"></i></div></div></div>
+            <div class="shopping-table-shell" data-component="shopping-list" role="region" aria-label="采购清单" data-aria-label-cn="采购清单" data-aria-label-en="Shopping list" aria-describedby="shopping-scroll-hint" tabindex="0" data-scroll-region>
+              <table class="shopping-table" id="shopping-table">
+                <caption class="sr-only" data-cn="采购清单：菜谱消耗量与建议购买量" data-en="Shopping list: recipe consumption and suggested purchase">采购清单：菜谱消耗量与建议购买量</caption>
+                <thead><tr class="shopping-row shopping-head"><th scope="col" data-cn="食材" data-en="INGREDIENT">食材</th><th scope="col" data-cn="菜谱消耗量" data-en="CONSUMED">菜谱消耗量</th><th scope="col" data-cn="建议购买量" data-en="PURCHASE">建议购买量</th><th scope="col" data-cn="状态" data-en="STATUS">状态</th></tr></thead>
+                <tbody>
+                  <tr class="shopping-row is-bought"><td><label><input type="checkbox" checked data-shopping-id="potato"><strong data-cn="土豆" data-en="Potato">土豆</strong></label></td><td data-bind="shopping.consumptionGrams" data-bind-value="300" data-cn="300 g" data-en="300 g">300 g</td><td data-bind="shopping.packagePurchaseQuantity" data-bind-value="1000" data-cn="1 kg · 1 袋" data-en="1 kg · 1 bag">1 kg · 1 袋</td><td><span class="status status-done" data-cn="已买" data-en="Bought">已买</span></td></tr>
+                  <tr class="shopping-row is-bought"><td><label><input type="checkbox" checked data-shopping-id="carrot"><strong data-cn="胡萝卜" data-en="Carrot">胡萝卜</strong></label></td><td data-bind="shopping.consumptionGrams" data-bind-value="100" data-cn="100 g" data-en="100 g">100 g</td><td data-bind="shopping.packagePurchaseQuantity" data-bind-value="500" data-cn="500 g · 1 袋" data-en="500 g · 1 bag">500 g · 1 袋</td><td><span class="status status-done" data-cn="已买" data-en="Bought">已买</span></td></tr>
+                  <tr class="shopping-row"><td><label><input type="checkbox" data-shopping-id="chicken-thigh"><strong data-cn="鸡腿肉" data-en="Chicken thigh">鸡腿肉</strong></label></td><td data-bind="shopping.consumptionGrams" data-bind-value="300" data-cn="300 g" data-en="300 g">300 g</td><td data-bind="shopping.packagePurchaseQuantity" data-bind-value="500" data-cn="500 g · 1 盒" data-en="500 g · 1 tray">500 g · 1 盒</td><td><span class="status" data-cn="待买" data-en="To buy">待买</span></td></tr>
+                  <tr class="shopping-row"><td><label><input type="checkbox" data-shopping-id="cabbage"><strong data-cn="白菜" data-en="Napa cabbage">白菜</strong></label></td><td data-bind="shopping.consumptionGrams" data-bind-value="250" data-cn="250 g" data-en="250 g">250 g</td><td data-bind="shopping.packagePurchaseQuantity" data-bind-value="1000" data-cn="1 kg · 1 棵" data-en="1 kg · 1 head">1 kg · 1 棵</td><td><span class="status" data-cn="待买" data-en="To buy">待买</span></td></tr>
+                  <tr class="shopping-row"><td><label><input type="checkbox" data-shopping-id="tofu"><strong data-cn="北豆腐" data-en="Firm tofu">北豆腐</strong></label></td><td data-bind="shopping.consumptionGrams" data-bind-value="300" data-cn="300 g" data-en="300 g">300 g</td><td data-bind="shopping.packagePurchaseQuantity" data-bind-value="400" data-cn="400 g · 1 盒" data-en="400 g · 1 pack">400 g · 1 盒</td><td><span class="status" data-cn="待买" data-en="To buy">待买</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-scroll-hint" id="shopping-scroll-hint"><span aria-hidden="true">↔</span> <span data-cn="左右滑动查看更多食材" data-en="Swipe horizontally to see more ingredients">左右滑动查看更多食材</span></p>
+            <div class="shopping-more"><span data-cn="还有 3 种调味食材" data-en="3 more seasoning ingredients">还有 3 种调味食材</span><button class="text-button" type="button" data-action="show-more-shopping"><span data-cn="展开全部" data-en="Show all">展开全部</span> <span aria-hidden="true">↓</span></button></div>
+          </section>
+
+          <section class="section-block records-grid" id="records" data-view-panel="records" data-section="cooking-record" aria-labelledby="records-heading">
+            <div class="record-column"><p class="section-kicker" data-cn="留下反馈" data-en="CLOSE THE LOOP">留下反馈</p><h2 id="records-heading" data-cn="做完饭，记下这一餐。" data-en="Save what worked.">做完饭，记下这一餐。</h2><p class="section-subcopy" data-cn="下一次的推荐，会从你真实做过的饭开始变好。" data-en="Your next recommendation gets better from what you actually cook.">下一次的推荐，会从你真实做过的饭开始变好。</p><form class="feedback-form" id="cooking-feedback-form" data-form="cooking-record"><fieldset><legend data-cn="今天的土豆炖鸡怎么样？" data-en="How was today's chicken stew?">今天的土豆炖鸡怎么样？</legend><div class="rating-row" role="radiogroup" aria-label="味道评分" data-aria-label-cn="味道评分" data-aria-label-en="Taste rating"><label><input type="radio" name="taste" value="1"><span>1</span></label><label><input type="radio" name="taste" value="2"><span>2</span></label><label><input type="radio" name="taste" value="3"><span>3</span></label><label class="is-selected"><input type="radio" name="taste" value="4" checked><span>4</span></label><label><input type="radio" name="taste" value="5"><span>5</span></label></div></fieldset><div class="field-grid"><label><span data-cn="实际做了多少份？" data-en="Actual servings">实际做了多少份？</span><select name="actual-servings"><option value="3" data-cn="3 份" data-en="3 servings">3 份</option><option value="2" data-cn="2 份" data-en="2 servings">2 份</option><option value="4" data-cn="4 份" data-en="4 servings">4 份</option></select></label><label><span data-cn="想告诉灶边什么？" data-en="A note for Zaobian">想告诉灶边什么？</span><input type="text" name="notes" value="土豆很软，下次少放一点油" aria-label="反馈备注" data-aria-label-cn="反馈备注" data-aria-label-en="Feedback note"></label></div><button class="button button-primary" type="submit" data-action="save-cooking-record"><span data-cn="保存这次记录" data-en="Save cooking record">保存这次记录</span> <span aria-hidden="true">→</span></button></form></div>
+            <aside class="record-history" aria-label="最近的做饭记录" data-aria-label-cn="最近的做饭记录" data-aria-label-en="Recent cooking records"><div class="card-topline"><span class="card-label" data-cn="最近记录" data-en="RECENT LOG">最近记录</span><button class="more-button" type="button" data-action="view-all-records" aria-label="查看全部记录" data-aria-label-cn="查看全部记录" data-aria-label-en="View all records">···</button></div><article class="history-item"><span class="history-date">08.18</span><div><strong data-cn="白菜烧豆腐" data-en="Braised tofu & cabbage">白菜烧豆腐</strong><small data-cn="林妈妈 · 口味 5 / 5" data-en="Lin mom · taste 5 / 5">林妈妈 · 口味 5 / 5</small></div><span class="history-check" aria-hidden="true">✓</span></article><article class="history-item"><span class="history-date">08.16</span><div><strong data-cn="油泼面配青菜" data-en="Biangbiang noodles & greens">油泼面配青菜</strong><small data-cn="全家 · 口味 4 / 5" data-en="Family · taste 4 / 5">全家 · 口味 4 / 5</small></div><span class="history-check" aria-hidden="true">✓</span></article><div class="empty-mini" data-state="empty-records"><span aria-hidden="true">＋</span><p data-cn="还没有更多记录" data-en="No more records yet">还没有更多记录</p><small data-cn="每一次反馈，都会让下一周更贴近你们。" data-en="Every note makes next week more yours.">每一次反馈，都会让下一周更贴近你们。</small></div></aside>
+          </section>
+
+          <section class="section-block family-section" id="family" data-view-panel="family" data-section="family-settings" aria-labelledby="family-heading">
+            <div class="section-heading"><div><p class="section-kicker" data-cn="家庭档案" data-en="HOUSEHOLD PROFILE">家庭档案</p><h2 id="family-heading" data-cn="让每个人都被照顾到。" data-en="Make room for everyone.">让每个人都被照顾到。</h2><p class="section-subcopy" data-cn="设置只用于安排更合适的份量、菜谱和提醒。" data-en="Settings shape portions, recipes, and reminders for your household.">设置只用于安排更合适的份量、菜谱和提醒。</p></div><button class="button button-quiet" type="button" data-action="edit-family"><span data-cn="编辑家庭" data-en="Edit family">编辑家庭</span></button></div>
+            <div class="family-layout"><div class="member-list" data-component="family-members"><article class="member-card member-card-primary"><span class="member-avatar avatar-forest">林</span><div><strong>林妈妈</strong><small>成人 · 偏好清淡</small><span class="member-meta">目标 1,800 kcal / 日</span></div><button class="more-button" type="button" aria-label="编辑林妈妈" data-aria-label-cn="编辑林妈妈" data-aria-label-en="Edit Lin mom">···</button></article><article class="member-card"><span class="member-avatar avatar-sun">林</span><div><strong>林爸爸</strong><small>成人 · 喜欢辣味</small><span class="member-meta">目标 2,200 kcal / 日</span></div><button class="more-button" type="button" aria-label="编辑林爸爸" data-aria-label-cn="编辑林爸爸" data-aria-label-en="Edit Lin dad">···</button></article><article class="member-card"><span class="member-avatar avatar-rose">满</span><div><strong>小满</strong><small>儿童 · 鸡蛋过敏</small><span class="member-meta">使用儿童份量模板</span></div><button class="more-button" type="button" aria-label="编辑小满" data-aria-label-cn="编辑小满" data-aria-label-en="Edit Xiaoman">···</button></article><button class="add-member" type="button" data-action="add-member"><span aria-hidden="true">＋</span><span data-cn="添加家庭成员" data-en="Add family member">添加家庭成员</span> <small>Add member</small></button></div><div class="setup-card" data-state="onboarding-complete"><div class="setup-card-head"><span class="setup-badge" aria-hidden="true">✓</span><div><strong data-cn="家庭设置已完成" data-en="Family setup complete">家庭设置已完成</strong><small data-cn="最后更新：今天 09:12" data-en="Last updated: today 09:12">最后更新：今天 09:12</small></div></div><ol class="setup-steps"><li class="is-done"><span>1</span><div><strong data-cn="家庭成员" data-en="Family members">家庭成员</strong><small data-cn="3 位家庭成员档案" data-en="3 family profiles">3 位家庭成员档案</small></div></li><li class="is-done"><span>2</span><div><strong data-cn="过敏与忌口" data-en="Allergies and dislikes">过敏与忌口</strong><small data-cn="已记录 1 项过敏原" data-en="1 allergen recorded">已记录 1 项过敏原</small></div></li><li class="is-done"><span>3</span><div><strong data-cn="份量与目标" data-en="Portions and goals">份量与目标</strong><small data-cn="已为成人设置估算目标" data-en="Adult estimates set">已为成人设置估算目标</small></div></li></ol><button class="text-button" type="button" data-action="restart-onboarding"><span data-cn="重新查看设置" data-en="Review setup">重新查看设置</span> <span aria-hidden="true">→</span></button></div></div>
+          </section>
+
+          <section class="section-block assistant-section" id="assistant-panel" data-panel="assistant" data-section="ai-assistant" aria-labelledby="assistant-heading">
+            <div class="assistant-intro"><span class="assistant-spark large-spark" aria-hidden="true">✦</span><p class="section-kicker" data-cn="你的厨房搭档" data-en="YOUR KITCHEN COMPANION">你的厨房搭档</p><h2 id="assistant-heading" data-cn="不知道今晚吃什么？先问一句。" data-en="Not sure what to cook? Start with a question.">不知道今晚吃什么？先问一句。</h2><p data-cn="灶边会基于家庭档案和当前计划给出建议，重要的调整会先请你确认。" data-en="Zaobian suggests from your family profile and current plan. Important changes always need your approval.">灶边会基于家庭档案和当前计划给出建议，重要的调整会先请你确认。</p></div><div class="assistant-panel"><div class="assistant-message"><span class="assistant-avatar" aria-hidden="true">灶</span><div><p data-cn="你可以这样问我：" data-en="Try asking:">你可以这样问我：</p><div class="prompt-chips"><button type="button" data-action="ask-assistant" data-prompt="今晚想吃清淡一点"><span data-cn="今晚想吃清淡一点" data-en="Make tonight lighter">今晚想吃清淡一点</span></button><button type="button" data-action="ask-assistant" data-prompt="把晚餐换成 20 分钟内"><span data-cn="晚餐 20 分钟内" data-en="Dinner under 20 minutes">晚餐 20 分钟内</span></button><button type="button" data-action="ask-assistant" data-prompt="这周少买一点肉"><span data-cn="这周少买一点肉" data-en="Buy less meat this week">这周少买一点肉</span></button></div></div></div><form class="assistant-input" data-form="assistant"><label for="assistant-question" class="sr-only" data-cn="问问灶边" data-en="Ask Zaobian">问问灶边</label><input id="assistant-question" name="question" type="text" placeholder="比如：把今晚的菜换得清淡一点" data-placeholder-cn="比如：把今晚的菜换得清淡一点" data-placeholder-en="For example: make tonight's dinner lighter"><button type="submit" data-action="send-assistant" aria-label="发送问题" data-aria-label-cn="发送问题" data-aria-label-en="Send question">→</button></form><p class="assistant-disclaimer" data-cn="AI 建议仅供家庭安排参考 · 不替代医疗或营养专业意见" data-en="AI suggestions are for planning only · not medical or nutrition advice">AI 建议仅供家庭安排参考 · 不替代医疗或营养专业意见</p></div>
+          </section>
+
+          <section class="state-shelf" id="ui-states" data-section="states" data-template-container hidden aria-hidden="true" aria-labelledby="states-heading"><div class="state-shelf-heading"><p class="section-kicker" data-cn="状态示例" data-en="UI STATES">状态示例</p><h2 id="states-heading" data-cn="需要时，信息也要说清楚。" data-en="Clear states for real-life moments.">需要时，信息也要说清楚。</h2></div><div class="state-grid"><article class="state-card state-empty" data-state="empty"><span class="state-symbol" aria-hidden="true">○</span><h3 data-cn="还没有一周计划" data-en="No week plan yet">还没有一周计划</h3><p data-cn="设置家庭偏好后，生成一份从今天开始的计划。" data-en="Set family preferences, then generate a plan for the week.">设置家庭偏好后，生成一份从今天开始的计划。</p><button class="text-button" type="button" data-action="create-first-plan"><span data-cn="开始设置" data-en="Get started">开始设置</span> <span aria-hidden="true">→</span></button></article><article class="state-card state-blocked" data-state="blocked-allergy"><span class="state-symbol" aria-hidden="true">!</span><h3 data-cn="这道菜不能安排" data-en="This recipe is blocked">这道菜不能安排</h3><p data-cn="番茄炒蛋含有鸡蛋，与小满的过敏设置冲突。" data-en="Tomato and egg conflicts with Xiaoman's egg allergy.">番茄炒蛋含有鸡蛋，与小满的过敏设置冲突。</p><button class="text-button" type="button" data-action="find-replacement"><span data-cn="找替代菜谱" data-en="Find a replacement">找替代菜谱</span> <span aria-hidden="true">→</span></button></article><article class="state-card state-pending" data-state="pending-confirmation"><span class="state-symbol" aria-hidden="true">↗</span><h3 data-cn="有一项建议等你确认" data-en="One suggestion needs approval">有一项建议等你确认</h3><p data-cn="根据 3 次反馈，灶边建议把小满的晚餐份量调到 80 g。" data-en="After 3 notes, Zaobian suggests 80 g for Xiaoman's dinner portion.">根据 3 次反馈，灶边建议把小满的晚餐份量调到 80 g。</p><button class="text-button" type="button" data-action="review-proposal"><span data-cn="查看并确认" data-en="Review & approve">查看并确认</span> <span aria-hidden="true">→</span></button></article></div></section>
+
+          <section class="pending-confirmation" id="pending-change" data-state="pending-confirmation" data-panel="confirmation" aria-labelledby="pending-heading"><div class="pending-mark" aria-hidden="true">↗</div><div class="pending-copy"><p class="section-kicker" data-cn="待确认的改变" data-en="PENDING CHANGE">待确认的改变</p><h2 id="pending-heading" data-cn="要把小满的晚餐份量调到 80 g 吗？" data-en="Change Xiaoman's dinner portion to 80 g?">要把小满的晚餐份量调到 80 g 吗？</h2><p data-cn="依据：最近 3 次做饭记录中的实际剩余量。确认后，只会影响小满的份量，不会改变其他家庭成员。" data-en="Based on leftovers in the last 3 cooking records. Only Xiaoman's portion will change.">依据：最近 3 次做饭记录中的实际剩余量。确认后，只会影响小满的份量，不会改变其他家庭成员。</p><small data-cn="建议由家庭管理员确认 · 2026.08.20 09:12" data-en="Household admin approval · 2026.08.20 09:12">建议由家庭管理员确认 · 2026.08.20 09:12</small></div><div class="pending-actions"><button class="button button-primary" type="button" data-action="approve-proposal"><span data-cn="确认调整" data-en="Approve change">确认调整</span></button><button class="button button-quiet" type="button" data-action="dismiss-proposal"><span data-cn="暂不调整" data-en="Not now">暂不调整</span></button></div></section>
+        </div>
+        <footer class="page-footer"><span data-cn="灶边 · 西安 MVP" data-en="Zaobian · Xi'an MVP">灶边 · 西安 MVP</span><span data-cn="估算值仅供家庭安排参考" data-en="Estimates are for household planning only">估算值仅供家庭安排参考</span><a href="#main-content"><span data-cn="回到顶部" data-en="Back to top">回到顶部</span> ↑</a></footer>
+      </main>
+    </div>
+    <script src="src/index.js"></script>
+    <script src="src/app.js" data-app-layer="cookbook-app"></script>
+  </body>
+</html>
